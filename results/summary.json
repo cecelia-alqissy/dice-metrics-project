@@ -1,0 +1,60 @@
+{
+ "thresholds": [
+  0.10777159799168975,
+  0.49464400103878114
+ ],
+ "counts": {
+  "Large (intracranial)": 187905,
+  "Small (lesion)": 343
+ },
+ "per_slice": {
+  "Large (intracranial)": [
+   17971,
+   17985,
+   18104,
+   18150,
+   18727,
+   19598,
+   19587,
+   19450,
+   19189,
+   19144
+  ],
+  "Small (lesion)": [
+   0,
+   0,
+   0,
+   0,
+   97,
+   149,
+   97,
+   0,
+   0,
+   0
+  ]
+ },
+ "fp_dist": {
+  "Large (intracranial)": 79.11384202527394,
+  "Small (lesion)": 190.87430418995638
+ },
+ "deleted_slice": {
+  "Large (intracranial)": 5,
+  "Small (lesion)": 5
+ },
+ "selftest": {
+  "Large (intracranial)": {
+   "Dice": 1.0,
+   "IoU": 1.0,
+   "HD95": 0.0,
+   "HDmax": 0.0,
+   "RVE": 0.0
+  },
+  "Small (lesion)": {
+   "Dice": 1.0,
+   "IoU": 1.0,
+   "HD95": 0.0,
+   "HDmax": 0.0,
+   "RVE": 0.0
+  }
+ }
+}
